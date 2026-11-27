@@ -12,7 +12,7 @@
 
 # 🚀 About Me
 
-I'm **Muhammadhu Anas**, a passionate **Frontend Web Developer** who enjoys building modern, responsive, and user-friendly websites with clean UI/UX.
+I'm **Muhammadhu Anas**, a passionate **Full Stack Web Developer** who enjoys building modern, responsive, and user-friendly websites with clean UI/UX.
 
 I leverage **Artificial Intelligence** to enhance my development workflow, enabling me to create high-quality web applications more efficiently while continuously learning advanced technologies.
 
