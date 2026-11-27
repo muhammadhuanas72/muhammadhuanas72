@@ -1,7 +1,7 @@
 # Hi there 👋 I'm Muhammadhu Anas
 
 <h3 align="center">
-💻 Frontend Web Developer | 🤖 AI Enthusiast | 🚀 Building Modern Web Experiences
+💻 Full Stack Web Developer | 🤖 AI Enthusiast | 🚀 Building Modern Web Experiences
 </h3>
 
 <p align="center">
