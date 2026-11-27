@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Frontend+Web+Developer;AI+Powered+Web+Developer;Building+Responsive+Websites;Full+Stack+Developer+in+Progress;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full Stack+Web+Developer;AI+Powered+Web+Developer;Building+Responsive+Websites;Full+Stack+Developer+in+Progress;Always+Learning+New+Technologies" />
 </p>
 
 ---
